@@ -1,0 +1,6 @@
+{
+  "name": "MathDiagnos Pro",
+  "description": "Asisten Belajar dan Diagnostik Matematika SMA & Dasar Berbasis AI. Analisis pengerjaan soal (tulis tangan/ketikan), identifikasi jenis kesalahan (Konsep, Prosedur, Hitung, Pemahaman), dapatkan rekomendasi belajar, dan latihan soal serupa.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
